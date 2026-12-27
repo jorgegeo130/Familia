@@ -67,6 +67,64 @@ function setZoom(value,preserve=true){
  if(preserve)requestAnimationFrame(()=>{box.scrollLeft=px*stage.offsetWidth-box.clientWidth/2;box.scrollTop=py*stage.offsetHeight-box.clientHeight/2})
 }
 $('zoomIn').onclick=()=>setZoom(zoom+.5);$('zoomOut').onclick=()=>setZoom(zoom-.5);$('zoomReset').onclick=()=>{setZoom(1,false);$('imageScroll').scrollTo(0,0)};
+
+// Pinch-to-zoom on touch screens, anchored to the point between both fingers.
+// Keep ordinary one-finger scrolling and a simple tap on a scene unchanged.
+(function enableViewerPinch(){
+ const box=$('imageScroll'),stage=$('imageStage');
+ let gesture=null,remaining=null;
+ const midpoint=touches=>({
+  x:(touches[0].clientX+touches[1].clientX)/2,
+  y:(touches[0].clientY+touches[1].clientY)/2,
+  distance:Math.hypot(touches[0].clientX-touches[1].clientX,touches[0].clientY-touches[1].clientY)
+ });
+ function begin(touches){
+  const m=midpoint(touches),r=stage.getBoundingClientRect();
+  if(!r.width||!r.height||m.distance<1)return;
+  gesture={zoom,distance:m.distance,x:(m.x-r.left)/r.width,y:(m.y-r.top)/r.height};
+  remaining=null;
+ }
+ function prevent(e){if(e.cancelable)e.preventDefault()}
+ function clear(){gesture=null;remaining=null}
+ box.addEventListener('touchstart',e=>{
+  if(e.touches.length>=2){prevent(e);begin(e.touches)}
+ },{passive:false});
+ box.addEventListener('touchmove',e=>{
+  if(e.touches.length>=2){
+   prevent(e);
+   if(!gesture)begin(e.touches);
+   if(!gesture)return;
+   const m=midpoint(e.touches);
+   setZoom(gesture.zoom*m.distance/gesture.distance,false);
+   const r=stage.getBoundingClientRect();
+   box.scrollLeft+=r.left+gesture.x*r.width-m.x;
+   box.scrollTop+=r.top+gesture.y*r.height-m.y;
+  }else if(remaining&&e.touches.length===1){
+   prevent(e);
+   const t=e.touches[0];
+   box.scrollLeft+=remaining.x-t.clientX;
+   box.scrollTop+=remaining.y-t.clientY;
+   remaining={x:t.clientX,y:t.clientY};
+  }
+ },{passive:false});
+ box.addEventListener('touchend',e=>{
+  if(!gesture&&!remaining)return;
+  // Do not turn the end of a pinch into a click on a scene marker.
+  prevent(e);
+  if(e.touches.length>=2){begin(e.touches);return}
+  gesture=null;
+  remaining=e.touches.length===1?{x:e.touches[0].clientX,y:e.touches[0].clientY}:null;
+ },{passive:false});
+ box.addEventListener('touchcancel',clear);
+ $('viewer').addEventListener('close',clear);
+ // Safari also emits proprietary gesture events; prevent page zoom in this viewer.
+ box.addEventListener('gesturestart',prevent,{passive:false});
+ box.addEventListener('gesturechange',prevent,{passive:false});
+ if(navigator.maxTouchPoints>0||'ontouchstart' in window){
+  $('viewerTip').textContent='Separa o junta dos dedos para ampliar o reducir la postal. Desliza un dedo para recorrerla.';
+ }
+})();
+
 $('closeViewer').onclick=()=>$('viewer').close();$('viewer').addEventListener('close',()=>{document.body.style.overflow='';if(prevFocus?.isConnected)prevFocus.focus();activeYear=null});
 $('viewer').addEventListener('click',e=>{if(e.target===$('viewer')){const r=$('viewer').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('viewer').close()}});
 function shiftCard(offset){if(activeYear===null)return;const a=[...POSTALES].sort((x,y)=>x.year-y.year);const p=a[a.findIndex(q=>q.year===activeYear)+offset];if(p)openViewer(p.year)}
