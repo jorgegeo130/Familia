@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#183c38">
+<title>Una familia de postal · Nuestro álbum de Navidad</title>
+<meta name="description" content="Veinte años dibujando una manera de deciros que os quiero. Un álbum familiar de postales navideñas.">
+<link rel="stylesheet" href="style.css">
+<script src="postales.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<header class="site-header"><div class="topbar wrap">
+<a href="#inicio" class="brand"><span class="brand-icon" aria-hidden="true">✷</span><span>Una familia<br><i>de postal</i></span></a>
+<button id="menuToggle" class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+<nav id="mainNav" aria-label="Navegación principal"><a href="#archivo">Las postales</a><a href="#comparar">Máquina del tiempo</a><a href="#jugar">Jugar</a><button class="nav-fav" id="navFav" type="button"><span aria-hidden="true">♡</span> Favoritas</button></nav>
+</div></header>
+<main id="inicio">
+<section class="hero wrap" aria-labelledby="hero-title">
+<div class="hero-copy"><p class="eyebrow"><span></span> NUESTRO ÁLBUM FAMILIAR</p><h1 id="hero-title">Una familia<br>de <em>postal.</em></h1><p class="intro">Veinte años dibujando una manera de deciros que os quiero.</p>
+<p class="hero-description">Desde aquella primera Navidad de 2006, cuando estaba de misionero en la India, hasta hoy: recuerdos, caricaturas, risas y mucho cariño.</p><div class="actions"><a href="#archivo" class="button primary">Recorrer las Navidades</a><button id="openCollage" class="button outline">Ver el collage</button></div><div class="signature"><span>Con cariño,</span><em>Jorge</em></div></div>
+<div class="hero-art"><div class="album-frame"><div class="album-image"><img src="assets/collage.webp" alt="Collage original de las postales de Navidad de distintos años, preparado por Jorge"></div><div class="album-caption"><span><strong>Navidad a Navidad</strong><br><small>Un recuerdo que sigue creciendo</small></span><span class="stamp">2006<br><span>✦</span><br>2026</span></div></div></div>
+</section>
+<section class="archive section wrap" id="archivo">
+<div class="section-top"><div><p class="eyebrow"><span></span> EL ÁLBUM</p><h2>Navidad tras Navidad</h2><p class="muted">Recorre las Navidades que ya forman parte de nuestro álbum.</p></div><button id="randomCard" class="text-btn">✷ &nbsp; Una postal al azar</button></div>
+<div class="archive-tools"><div class="filter-tabs" role="group" aria-label="Filtrar postales"><button class="filter active" data-filter="all" aria-pressed="true">Todas</button><button class="filter" data-filter="fav" aria-pressed="false">♡ Favoritas <span id="favoriteCount">0</span></button></div><label class="sort"><span>Orden</span><select id="sort"><option value="desc">Más recientes</option><option value="asc">Más antiguas</option></select></label></div>
+<div id="cardGrid" class="postcard-grid"></div>
+<p class="archive-footnote" id="archiveCount">Seguimos completando las historias de nuestras postales.</p>
+</section>
+<section class="compare-section" id="comparar"><div class="wrap section compare-inner">
+<div class="section-top"><div><p class="eyebrow light"><span></span> EN EL TIEMPO</p><h2>La máquina del tiempo</h2><p>Elige dos Navidades y descubre cómo ha cambiado nuestro pequeño mundo.</p></div></div>
+<div class="comparison"><div class="compare-panel"><label for="yearA">Primera Navidad</label><select id="yearA"></select><button class="compare-image" id="compareA"><img alt=""></button></div><span class="compare-vs" aria-hidden="true">↔</span><div class="compare-panel"><label for="yearB">Segunda Navidad</label><select id="yearB"></select><button class="compare-image" id="compareB"><img alt=""></button></div></div><p class="compare-caption" id="compareCaption"></p></div></section>
+<section id="jugar" class="wrap section game-section"><div class="section-top"><div><p class="eyebrow"><span></span> PARA TODAS LAS EDADES</p><h2>Juega con las postales</h2><p class="muted">Busca los detalles y descubre las historias familiares que esconden los dibujos.</p></div></div><div class="game-section-heading"><h3>¿Dónde está?</h3><p class="muted">Encuentra personajes y objetos dentro de las postales.</p></div>
+<div class="game-card"><div class="game-sidebar"><p class="game-count eyebrow" id="gameCount">RETO 1</p><h3 id="gameTitle">Encuentra el detalle</h3><p id="gamePrompt"></p><div id="gameFeedback" role="status" aria-live="polite"></div><div class="game-actions"><button class="button outline" id="gameHint">Dame una pista</button><button class="button primary" id="gameNext" hidden>Siguiente reto</button><button class="text-btn" id="gameRestart" hidden>Volver a jugar</button></div></div><div class="game-art"><div class="game-image" id="gameImage"><img id="gamePhoto" alt="Postal del reto"><button id="gameTarget" aria-label="Detalle que hay que encontrar" title="Detalle encontrado" hidden><span>✓</span></button></div><p class="game-instructions">Pulsa sobre el detalle en la imagen. Puedes pedir una pista cuando quieras.</p></div></div>
+<div class="meaning-game">
+  <div class="game-section-heading"><h3>¿Por qué aparece así?</h3><p class="muted">Cada caricatura esconde una historia. Adivina qué hay detrás de cada guiño familiar.</p></div>
+  <div class="meaning-card">
+    <div class="meaning-main">
+      <div class="meaning-year"><label for="meaningYear">Elige una Navidad</label><select id="meaningYear"><option value="all">Todas las Navidades</option></select></div><p class="eyebrow" id="meaningCount"></p>
+      <h3 id="meaningQuestion"></h3>
+      <div class="meaning-options" id="meaningOptions" role="group" aria-labelledby="meaningQuestion"></div>
+      <button class="button primary meaning-next" id="meaningNext" hidden>Siguiente pregunta</button>
+      <button class="button outline meaning-next" id="meaningRestart" hidden>Volver a jugar</button>
+    </div>
+    <aside class="meaning-story" aria-live="polite">
+      <span class="meaning-symbol" aria-hidden="true">✷</span>
+      <h3 id="meaningStoryTitle">La historia detrás del dibujo</h3>
+      <p id="meaningFeedback">Elige una respuesta para descubrir la anécdota que inspiró la caricatura.</p><button id="meaningViewScene" class="button meaning-view" hidden>Ver la escena en la postal</button>
+    </aside>
+  </div>
+</div></section>
+</main>
+<footer class="site-footer"><div class="wrap footer-content"><a href="#inicio" class="brand"><span class="brand-icon" aria-hidden="true">✷</span><span>Una familia<br><i>de postal</i></span></a><p>Una tradición familiar que continúa, Navidad a Navidad.</p><span>Hecho con cariño · Jorge</span></div></footer>
+<dialog id="viewer" class="viewer">
+<div class="viewer-head"><div><p class="eyebrow" id="viewerTag">NUESTRO ÁLBUM</p><h2 id="viewerTitle">Postal</h2></div><div class="viewer-controls"><button id="zoomOut" aria-label="Alejar" title="Alejar">−</button><span id="zoomText">100%</span><button id="zoomIn" aria-label="Ampliar" title="Ampliar">+</button><button id="zoomReset" aria-label="Restablecer zoom" title="Restablecer zoom">Ajustar</button><button id="closeViewer" class="close" aria-label="Cerrar postal">×</button></div></div>
+<div class="viewer-body"><div class="viewer-main"><div class="image-scroll" id="imageScroll"><div class="image-stage" id="imageStage"><img id="viewerImage" alt="Postal navideña original"><div id="hotspots"></div></div></div><p class="viewer-tip" id="viewerTip">Amplía la imagen y deslízala para recorrer sus detalles.</p><div id="detailInfo" role="status" hidden></div></div><aside class="viewer-sidebar" id="viewerSidebar"><div class="viewer-intro"><details class="author-intro" id="authorIntroBox"><summary>La introducción de Jorge</summary><p id="viewerAuthorIntro" class="author-words"></p></details><p id="viewerDesc"></p><button id="viewerFav" class="button outline">♡ Guardar favorita</button></div><div class="detail-block"><div class="detail-heading"><h3>Descubre detalles</h3><button class="text-btn small" id="toggleHotspots" aria-pressed="true">Ocultar marcas</button></div><p class="muted small">Toca una marca o elige una escena.</p><div id="sceneSearchWrap" hidden><label class="sr-only" for="sceneSearch">Buscar personajes y escenas</label><input id="sceneSearch" type="search" placeholder="Buscar personajes…" autocomplete="off"><p class="muted small" id="sceneSearchCount" aria-live="polite"></p></div><div id="detailList"></div></div></aside></div>
+<div class="viewer-footer"><button id="prevCard" class="button outline">Postal anterior</button><button id="nextCard" class="button outline">Postal siguiente</button></div>
+</dialog>
+<div id="toast" class="toast" role="status" hidden></div>
+</body></html>
