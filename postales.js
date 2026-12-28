@@ -1486,7 +1486,7 @@ const POSTALES = [
 },
  {
   "year": 2026,
-  "image": "assets/2026.webp?v=20261228-1",
+  "image": "assets/2026.webp?v=20261228-2",
   "title": "Belén, nuestro pueblo",
   "description": "Toda la familia se reúne en un Belén lleno de vida, con los recuerdos y aficiones de hoy, nuevos personajes y un cielo que canta a quienes nos han dejado.",
   "intro": "La postal de 2026 es quizá la más completa desde el punto de vista estético, porque he conseguido reunir todas las escenas en un mismo ambiente. Esta vez he querido que toda la familia forme parte de un pequeño pueblo de Belén, con sus casas, terrazas, comercios, escuela, plaza y, naturalmente, el portal en el centro. A pesar de estar en un escenario de hace dos mil años, cada uno lleva consigo algo de su vida de hoy.\n\nTambién he querido dar un aspecto nuevo al recuerdo de quienes nos han dejado. En lugar de volver a utilizar el trineo de LEGO, aparecen con alas de angelitos, sosteniendo la pancarta de «Feliz Navidad, familia». Chulín se incorporó a última hora y, en esta versión, también lleva sus propias alas. No podía faltar. En la escena terrenal siguen apareciendo nuestras pequeñas historias: los viajes, el trabajo, las aficiones, los deportes, la escuela, los juegos y las nuevas pequeñas de la familia. También he añadido más mascotas: los gatos en la avioneta, el gato de Alicia y Pato en el tejado y Tequila corriendo por la plaza.\n\nEn la terraza me he representado sentado encima de un montón de postales, deseándoos un feliz 2027. Han pasado veinte años desde aquella primera felicitación que hice desde la India, pero el motivo por el que las preparo sigue siendo el mismo: celebrar la Navidad juntos y encontrar una manera que sea muy nuestra de deciros que os quiero.",
