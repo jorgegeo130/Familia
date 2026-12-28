@@ -770,13 +770,13 @@ const POSTALES = [
     },
     {
       "title": "Ángel, Kung Fu Panda",
-      "text": "Ángel aparece caracterizado como Kung Fu Panda, haciendo de una especie de guardaespaldas. Su comentario y la escena alrededor de Vanessa son parte de la broma.",
+      "text": "Ángel aparece caracterizado como Kung Fu Panda, haciendo de una especie de guardaespaldas. Su comentario y la escena alrededor de Andressa son parte de la broma.",
       "x": 60.7,
       "y": 40.0
     },
     {
-      "title": "Vanessa: ¿dónde me he metido?",
-      "text": "Vanessa acababa de llegar de Brasil y se incorporaba a la familia de Jackie y Toño. La puse mirando con humor el panorama familiar y preguntándose dónde se había metido.",
+      "title": "Andressa: ¿dónde me he metido?",
+      "text": "Andressa acababa de llegar de Brasil y se incorporaba a la familia de Jackie y Toño. La puse mirando con humor el panorama familiar y preguntándose dónde se había metido.",
       "x": 55.0,
       "y": 39.9
     },
@@ -1012,7 +1012,7 @@ const POSTALES = [
       "y": 40.4
     },
     {
-      "title": "Alejandra y Vanessa: de marcha",
+      "title": "Alejandra y Andressa: de marcha",
       "text": "Las dos aparecen juntas pensando si se van de marcha, pero procurando que no lo parezca.",
       "x": 54.0,
       "y": 48.1
@@ -1247,7 +1247,7 @@ const POSTALES = [
     },
     {
       "title": "El grupo de música",
-      "text": "Vanessa, Alejandra, Isaac Jr y el novio que tenía Alejandra en aquel momento forman un grupo musical de estilo heavy que toca para felicitar a toda la familia.",
+      "text": "Andressa, Alejandra, Isaac Jr y el novio que tenía Alejandra en aquel momento forman un grupo musical de estilo heavy que toca para felicitar a toda la familia.",
       "x": 54.5,
       "y": 67.1
     },
@@ -1472,7 +1472,7 @@ const POSTALES = [
     },
     {
       "title": "Familiarízate",
-      "text": "Guille, Vanessa, Alejandra, María, Isaac Jr e Isabel de Sevilla formaban aquel grupo de jóvenes. Los reuní sosteniendo el gran cartel que da sentido a toda la postal: «Familiarízate».",
+      "text": "Guille, Andressa, Alejandra, María, Isaac Jr e Isabel de Sevilla formaban aquel grupo de jóvenes. Los reuní sosteniendo el gran cartel que da sentido a toda la postal: «Familiarízate».",
       "x": 70.5,
       "y": 80.8
     },
@@ -1486,10 +1486,10 @@ const POSTALES = [
 },
  {
   "year": 2026,
-  "image": "assets/2026.webp",
+  "image": "assets/2026.webp?v=20261228-1",
   "title": "Belén, nuestro pueblo",
   "description": "Toda la familia se reúne en un Belén lleno de vida, con los recuerdos y aficiones de hoy, nuevos personajes y un cielo que canta a quienes nos han dejado.",
-  "intro": "La postal de 2026 es quizá la más completa desde el punto de vista estético, porque he conseguido reunir todas las escenas en un mismo ambiente. Esta vez he querido que toda la familia forme parte de un pequeño pueblo de Belén, con sus casas, terrazas, comercios, escuela, plaza y, naturalmente, el portal en el centro. A pesar de estar en un escenario de hace dos mil años, cada uno lleva consigo algo de su vida de hoy.\n\nTambién he querido dar un aspecto nuevo al recuerdo de quienes nos han dejado. En lugar de volver a utilizar el trineo de LEGO, aparecen con alas de angelitos, sosteniendo la pancarta de «Feliz Navidad, familia». Chulín se incorporó a última hora y se quedó sin alas, pero no podía faltar. En la escena terrenal siguen apareciendo nuestras pequeñas historias: los viajes, el trabajo, las aficiones, los deportes, la escuela, los juegos y las nuevas pequeñas de la familia.\n\nEn la terraza me he representado sentado encima de un montón de postales, deseándoos un feliz 2027. Han pasado veinte años desde aquella primera felicitación que hice desde la India, pero el motivo por el que las preparo sigue siendo el mismo: celebrar la Navidad juntos y encontrar una manera que sea muy nuestra de deciros que os quiero.",
+  "intro": "La postal de 2026 es quizá la más completa desde el punto de vista estético, porque he conseguido reunir todas las escenas en un mismo ambiente. Esta vez he querido que toda la familia forme parte de un pequeño pueblo de Belén, con sus casas, terrazas, comercios, escuela, plaza y, naturalmente, el portal en el centro. A pesar de estar en un escenario de hace dos mil años, cada uno lleva consigo algo de su vida de hoy.\n\nTambién he querido dar un aspecto nuevo al recuerdo de quienes nos han dejado. En lugar de volver a utilizar el trineo de LEGO, aparecen con alas de angelitos, sosteniendo la pancarta de «Feliz Navidad, familia». Chulín se incorporó a última hora y, en esta versión, también lleva sus propias alas. No podía faltar. En la escena terrenal siguen apareciendo nuestras pequeñas historias: los viajes, el trabajo, las aficiones, los deportes, la escuela, los juegos y las nuevas pequeñas de la familia. También he añadido más mascotas: los gatos en la avioneta, el gato de Alicia y Pato en el tejado y Tequila corriendo por la plaza.\n\nEn la terraza me he representado sentado encima de un montón de postales, deseándoos un feliz 2027. Han pasado veinte años desde aquella primera felicitación que hice desde la India, pero el motivo por el que las preparo sigue siendo el mismo: celebrar la Navidad juntos y encontrar una manera que sea muy nuestra de deciros que os quiero.",
   "scenes": [
     {
       "title": "Seis angelitos, una sola felicitación",
@@ -1499,13 +1499,13 @@ const POSTALES = [
     },
     {
       "title": "Chulín, incorporado a última hora",
-      "text": "Chulín también aparece junto a los angelitos. Lo añadí a última hora y se quedó sin alas, pero quería que estuviera presente.",
-      "x": 13.5,
-      "y": 10.4
+      "text": "Chulín también aparece junto a los angelitos, ahora con sus propias alas. Lo añadí a última hora porque quería que estuviera presente.",
+      "x": 14.7,
+      "y": 10.2
     },
     {
       "title": "Javier y Gloria, otro viaje en avioneta",
-      "text": "Javier y Gloria hacen muchos viajes y suelen llevar a las nietas. Por eso los puse en una avioneta. Incluí también dos pequeños gatos, un guiño a lo mucho que les gustan.",
+      "text": "Javier y Gloria hacen muchos viajes y suelen llevar a las nietas. Por eso los puse en una avioneta. En las ventanillas de la avioneta aparecen también unos pequeños gatos, un guiño a lo mucho que les gustan.",
       "x": 76.9,
       "y": 24.5
     },
@@ -1514,6 +1514,12 @@ const POSTALES = [
       "text": "Las dos nietas de Javier y Gloria, Teresa y Gabi, van colgadas de la avioneta. Es otro guiño a sus viajes y aventuras juntos.",
       "x": 89.4,
       "y": 25.3
+    },
+    {
+      "title": "El gato de Alicia y Pato",
+      "text": "También he querido incluir al gato de Alicia y Pato. Lo he escondido en lo alto del tejado de la derecha.",
+      "x": 96.2,
+      "y": 26.4
     },
     {
       "title": "La estrella de Belén",
@@ -1582,8 +1588,8 @@ const POSTALES = [
       "y": 72.1
     },
     {
-      "title": "Elena y Jordi, preparando el siguiente viaje",
-      "text": "Elena y Jordi aparecen juntos de pie, consultando un mapa, como si estuvieran planeando el siguiente viaje.",
+      "title": "Elena y Horty, preparando el siguiente viaje",
+      "text": "Elena y Horty aparecen juntas de pie, consultando un mapa, como si estuvieran planeando el siguiente viaje.",
       "x": 42.4,
       "y": 72.4
     },
@@ -1618,8 +1624,14 @@ const POSTALES = [
       "y": 66.1
     },
     {
+      "title": "Tequila, corriendo por la plaza",
+      "text": "Tequila, el perro de Juan Pedro y Sofía, también tiene su sitio en Belén. En esta versión lo he puesto corriendo por la plaza, delante del nacimiento.",
+      "x": 51.3,
+      "y": 72.0
+    },
+    {
       "title": "Una partida de cartas con los más jóvenes",
-      "text": "En este grupo que se ha sentado en la plaza aparecen Marta y Carlota, Paula, los dos Mario, Isaac Junior y su mujer, y Vanessa con su pareja. De momento queda pendiente anotar el nombre de la mujer de Isaac Junior.",
+      "text": "En este grupo que se ha sentado en la plaza aparecen Marta y Carlota, Paula, los dos Mario, Isaac Junior e Irene, y Andressa con Álvaro.",
       "x": 68.2,
       "y": 83.0
     },
@@ -1795,8 +1807,8 @@ const POSTALES = [
       "y": 74.9
     },
     {
-      "title": "Vanessa y su pareja, abogados",
-      "text": "Vanessa y su pareja ejercen como abogados. Los situé juntos, con un guiño a su profesión.",
+      "title": "Andressa y Álvaro, abogados",
+      "text": "Andressa y Álvaro ejercen como abogados. Los situé juntos, con un guiño a su profesión.",
       "x": 50.6,
       "y": 86.4
     },
@@ -1873,8 +1885,8 @@ const POSTALES = [
       "y": 58.9
     },
     {
-      "title": "Isaac Junior y su pareja, ¡viva el 2026!",
-      "text": "Isaac Junior y su pareja desean un feliz 2026. No tengo claro si estaban ya casados por entonces.",
+      "title": "Isaac Junior e Irene, ¡viva el 2026!",
+      "text": "Isaac Junior e Irene desean un feliz 2026. No tengo claro si estaban ya casados por entonces.",
       "x": 57.2,
       "y": 52.4
     },
@@ -1996,8 +2008,8 @@ const POSTALES = [
       "y": 73.2
     },
     {
-      "title": "Isaac Junior y su pareja, Caperucita y el lobo",
-      "text": "La pareja de Isaac Junior aparece caracterizada como Caperucita Roja y él como el lobo del cuento.",
+      "title": "Isaac Junior e Irene, Caperucita y el lobo",
+      "text": "Irene aparece caracterizada como Caperucita Roja e Isaac Junior como el lobo del cuento.",
       "x": 52.6,
       "y": 87.7
     },
@@ -2014,8 +2026,8 @@ const POSTALES = [
       "y": 75.2
     },
     {
-      "title": "Vanessa y su pareja, en el País de las Maravillas",
-      "text": "Vanessa aparece como Alicia en el País de las Maravillas y su pareja como el personaje de la merienda del té.",
+      "title": "Andressa y Álvaro, en el País de las Maravillas",
+      "text": "Andressa aparece como Alicia en el País de las Maravillas y Álvaro como el personaje de la merienda del té.",
       "x": 64.8,
       "y": 85.8
     },
@@ -2239,8 +2251,8 @@ const POSTALES = [
       "y": 86.4
     },
     {
-      "title": "Vanessa y su novio, dos abogados",
-      "text": "Es la primera postal en la que aparece el novio de Vanessa. Los dos son abogados y por eso llevan sus togas y documentos.",
+      "title": "Andressa y Álvaro, dos abogados",
+      "text": "Es la primera postal en la que aparece Álvaro, el novio de Andressa. Los dos son abogados y por eso llevan sus togas y documentos.",
       "x": 28.3,
       "y": 62.7
     },
@@ -2371,8 +2383,8 @@ const POSTALES = [
       "y": 33.5
     },
     {
-      "title": "Isaac Junior y su pareja, informáticos",
-      "text": "Isaac Junior y su pareja aparecen con camisetas que aluden a la informática, junto a un ordenador y un pequeño robot. Los dos se dedicaban a este ámbito.",
+      "title": "Isaac Junior e Irene, informáticos",
+      "text": "Isaac Junior e Irene aparecen con camisetas que aluden a la informática, junto a un ordenador y un pequeño robot. Los dos se dedicaban a este ámbito.",
       "x": 67.0,
       "y": 25.1
     },
@@ -2470,8 +2482,8 @@ const POSTALES = [
       "y": 76.4
     },
     {
-      "title": "Vanessa, al cuidado de Enzo",
-      "text": "Vanessa aparece dando una vuelta por el aire, cerca de Enzo, pendiente de él.",
+      "title": "Andressa, al cuidado de Enzo",
+      "text": "Andressa aparece dando una vuelta por el aire, cerca de Enzo, pendiente de él.",
       "x": 37.8,
       "y": 60.1
     },
@@ -2677,12 +2689,6 @@ const POSTALES = [
       "y": 75
     },
     {
-      "title": "Un detalle curioso: los Reyes Magos",
-      "text": "Aunque suelo incluir a los Reyes Magos en mis postales, este año no aparecen. Es una de las curiosidades de esta composición.",
-      "x": 58,
-      "y": 10.3
-    },
-    {
       "title": "La felicitación de Año Nuevo",
       "text": "En el centro del marco inferior, una pieza circular desea un próspero Año Nuevo.",
       "x": 49,
@@ -2836,8 +2842,8 @@ const POSTALES = [
        "y": 21.5
      },
      {
-       "title": "Vanessa, cámara en mano",
-       "text": "Vanessa aparece en otra ventana con una cámara para hacerse un selfie, un gesto muy propio de los jóvenes.",
+       "title": "Andressa, cámara en mano",
+       "text": "Andressa aparece en otra ventana con una cámara para hacerse un selfie, un gesto muy propio de los jóvenes.",
        "x": 73.6,
        "y": 34.4
      },
@@ -3088,8 +3094,8 @@ const POSTALES = [
        "y": 69.3
      },
      {
-       "title": "Vanessa y el Derecho",
-       "text": "Vanessa estaba en la etapa de sus estudios de Derecho. Por eso aparece con toga y mazo, reclamando orden en la sala.",
+       "title": "Andressa y el Derecho",
+       "text": "Andressa estaba en la etapa de sus estudios de Derecho. Por eso aparece con toga y mazo, reclamando orden en la sala.",
        "x": 81.5,
        "y": 68.8
      },
@@ -3175,7 +3181,7 @@ const POSTALES = [
        "y": 35.6
      },
      {
-       "title": "Jackie, Toño, Vanessa y Enzo: rumbo a Brasil",
+       "title": "Jackie, Toño, Andressa y Enzo: rumbo a Brasil",
        "text": "Los cuatro viajan en un coche volador hacia Brasil, de donde es Jackie. Si no recuerdo mal, iban a pasar allí las Navidades. Enzo disfruta de su aventura y aparece el comentario sobre los genes de Toño.",
        "x": 25.8,
        "y": 19.1
@@ -3701,12 +3707,15 @@ const RETOS = [
  {"year": 2025, "prompt": "Encuentra a Jacobo y Marcos sobre los tejados.", "hint": "Mira arriba a la izquierda, junto a la luna.", "x": 29.9, "y": 23.5, "rx": 6.2, "ry": 8.1},
  {"year": 2025, "prompt": "Encuentra a Víctor en la escalera.", "hint": "Está arreglando cosas en la fachada derecha, encima del camión azul.", "x": 92.4, "y": 36.4, "rx": 4.7, "ry": 11},
  {"year": 2025, "prompt": "Encuentra a Fernando Junior en el kayak.", "hint": "Busca en el spa, en la parte inferior izquierda, cerca del balón.", "x": 35.8, "y": 89.3, "rx": 5.7, "ry": 7.0},
- {"year": 2026, "prompt": "Encuentra a Chulín, el único del cielo que no lleva alas.", "hint": "Mira junto al angelito de la esquina superior izquierda.", "x": 13.4, "y": 10.3, "rx": 2.1, "ry": 3.8},
+ {"year": 2026, "prompt": "Encuentra a Chulín, que también lleva alas de angelito.", "hint": "Mira junto al angelito de la esquina superior izquierda.", "x": 14.7, "y": 10.2, "rx": 2.8, "ry": 3.8},
  {"year": 2026, "prompt": "Encuentra a Javier y Gloria volando en su avioneta.", "hint": "Está en el cielo, en la parte derecha, acompañada por las dos nietas.", "x": 76.8, "y": 24.6, "rx": 10, "ry": 7.8},
+ {"year": 2026, "prompt": "Encuentra los gatos que viajan en la avioneta.", "hint": "Mira bien las pequeñas ventanillas del avión de Javier y Gloria.", "x": 73.5, "y": 27.0, "rx": 2.7, "ry": 2.2},
+ {"year": 2026, "prompt": "Encuentra al gato de Alicia y Pato.", "hint": "Busca su silueta en uno de los tejados, cerca del extremo superior derecho.", "x": 96.2, "y": 26.4, "rx": 2.2, "ry": 3.3},
  {"year": 2026, "prompt": "Encuentra las siluetas de los Reyes Magos.", "hint": "Mira a lo lejos, justo debajo de la gran estrella blanca.", "x": 34.8, "y": 39.2, "rx": 3.7, "ry": 3.5},
  {"year": 2026, "prompt": "Encuentra el puesto de naranjas de Valencia.", "hint": "Busca a la izquierda, bajo las terrazas del pueblo.", "x": 10.4, "y": 53.7, "rx": 7.3, "ry": 8.5},
  {"year": 2026, "prompt": "Encuentra a Ana y Sofía haciendo ganchillo.", "hint": "Están en la mesa de la parte inferior izquierda.", "x": 14.7, "y": 73.8, "rx": 4.3, "ry": 7},
- {"year": 2026, "prompt": "Encuentra el mapa de Elena y Jordi.", "hint": "Mira a las dos personas de pie, junto a la mesa.", "x": 43.3, "y": 73.1, "rx": 4, "ry": 4},
+ {"year": 2026, "prompt": "Encuentra el mapa de Elena y Horty.", "hint": "Mira a las dos personas de pie, junto a la mesa.", "x": 43.3, "y": 73.1, "rx": 4, "ry": 4},
+ {"year": 2026, "prompt": "Encuentra a Tequila, el perro de Juan Pedro y Sofía.", "hint": "Corre por la plaza, cerca del portal de Belén.", "x": 51.3, "y": 72.0, "rx": 3.5, "ry": 4.0},
  {"year": 2026, "prompt": "Encuentra a Pato montado en su vaca de ruta.", "hint": "Busca en el extremo inferior derecho, sobre el cartel de la ruta.", "x": 92.2, "y": 76.8, "rx": 5.9, "ry": 10},
  {"year": 2026, "prompt": "Encuentra la entrada de la escuela.", "hint": "Busca el cartel «Escuela», a la derecha del pueblo.", "x": 82.7, "y": 53.1, "rx": 3.9, "ry": 3.1},
  {"year": 2026, "prompt": "Encuentra a Isaac y Blanca escalando la torre.", "hint": "Mira en el centro de la postal, a la izquierda de la terraza de Jorge.", "x": 45.0, "y": 41.0, "rx": 3.5, "ry": 10},
@@ -3758,7 +3767,7 @@ const ANECDOTAS = [
  {"year": 2012, "sceneTitle": "Toñín y Mariela: todos los arreglos", "question": "¿Qué actividad de Toñín inspira su escena?", "options": ["La magia.", "El baile.", "Los arreglos y reparaciones de casa."], "correct": 2, "explanation": "Toñín se ocupaba de reparar todo tipo de cosas en casa."},
  {"year": 2012, "sceneTitle": "Tío Bernardo y tía Emilia: salud para todos", "question": "¿Qué deseo comparten los tíos con toda la familia?", "options": ["Salud para todos.", "Más vacaciones.", "Una casa nueva."], "correct": 0, "explanation": "La pancarta expresa el deseo de salud y el cariño que les unía."},
  {"year": 2012, "sceneTitle": "El escaparate del Berlín Cabaret", "question": "¿Qué postal anterior está expuesta en el pequeño escaparate?", "options": ["La de las fotografías con pinzas.", "La de 2011, el iPad.", "La de los astronautas."], "correct": 1, "explanation": "Jorge recupera la postal de 2011 en miniatura."},
- {"year": 2012, "sceneTitle": "Vanessa: ¿dónde me he metido?", "question": "¿De dónde acababa de llegar Vanessa?", "options": ["De la India.", "De Sevilla.", "De Brasil."], "correct": 2, "explanation": "Vanessa acababa de incorporarse a la familia de Jackie y Toño."},
+ {"year": 2012, "sceneTitle": "Andressa: ¿dónde me he metido?", "question": "¿De dónde acababa de llegar Andressa?", "options": ["De la India.", "De Sevilla.", "De Brasil."], "correct": 2, "explanation": "Andressa acababa de incorporarse a la familia de Jackie y Toño."},
  {"year": 2012, "sceneTitle": "Nacho, Yoli y Rodrigo", "question": "¿Con qué equipo de baloncesto se relaciona la D de Nacho?", "options": ["Estudiantes.", "Real Madrid.", "Barcelona."], "correct": 0, "explanation": "La D alude a la Demencia de Estudiantes."},
  {"year": 2012, "sceneTitle": "Juan Pedro y Sofía: aforo completo", "question": "¿Por qué aparece Sofía cantando como en un escenario?", "options": ["Porque estudiaba piano.", "Porque cantaba en el coro.", "Porque había abierto un teatro."], "correct": 1, "explanation": "Sofía cantaba en el coro y la escena reúne su afición con el Berlín Cabaret."},
  {"year": 2012, "sceneTitle": "Isabel la Canaria: qué vueltas da la vida", "question": "¿Qué afición explica los giros de Isabel?", "options": ["La pesca.", "El ciclismo.", "El baile."], "correct": 2, "explanation": "El baile es una de las constantes de Isabel en las postales."},
@@ -3860,7 +3869,7 @@ const ANECDOTAS = [
  {"year": 2017, "sceneTitle": "Papá y mamá: hasta el infinito y más allá", "question": "¿Qué quiso expresar Jorge a través del cartel de sus padres?", "options": ["El amor que vivieron hasta el final y más allá.", "Sus ganas de viajar al espacio.", "Su gusto por los dibujos animados."], "correct": 0, "explanation": "Es un homenaje al amor de sus padres, que va más allá de la muerte."},
  {"year": 2017, "sceneTitle": "Mariela: apoya", "question": "¿Qué relación explica el mensaje que lleva Mariela?", "options": ["Su afición al teatro.", "El apoyo que ha sido para Toñín.", "Su trabajo con ordenadores."], "correct": 1, "explanation": "Jorge piensa en el apoyo que Mariela ha ofrecido a Toñín."},
  {"year": 2017, "sceneTitle": "Toñín: atrévete", "question": "¿Por qué Toñín nos invita a atrevernos?", "options": ["Porque practicaba paracaidismo.", "Porque aprendía magia.", "Por su carácter valiente y emprendedor."], "correct": 2, "explanation": "Siempre ha sido valiente y emprendedor."},
- {"year": 2017, "sceneTitle": "Familiarízate", "question": "¿Quiénes sostenían el cartel que da nombre a la postal?", "options": ["El grupo de jóvenes de la familia.", "Los abuelos.", "Los niños más pequeños."], "correct": 0, "explanation": "Eran Guille, Vanessa, Alejandra, María, Isaac Jr e Isabel de Sevilla."},
+ {"year": 2017, "sceneTitle": "Familiarízate", "question": "¿Quiénes sostenían el cartel que da nombre a la postal?", "options": ["El grupo de jóvenes de la familia.", "Los abuelos.", "Los niños más pequeños."], "correct": 0, "explanation": "Eran Guille, Andressa, Alejandra, María, Isaac Jr e Isabel de Sevilla."},
 
  {"year": 2016, "sceneTitle": "Nieves y Eduardo: Belenes del Mundo", "question": "¿Qué había organizado Nieves aquel año?", "options": ["Una exposición de belenes de su colección.", "Un concurso de pintura.", "Un viaje a Tierra Santa."], "correct": 0, "explanation": "Nieves había preparado una exposición de Belenes del Mundo. Eduardo bromeaba con que la siguiente sería de todo el universo."},
  {"year": 2016, "sceneTitle": "Papá, Isabel y el tío Bernardo: el globo de Up", "question": "¿Qué película inspiró la forma en que viajaban por el cielo?", "options": ["Cars.", "Up.", "Buscando a Nemo."], "correct": 1, "explanation": "El globo y la casita voladora recuerdan la película Up."},
@@ -3881,15 +3890,15 @@ const ANECDOTAS = [
  {"year": 2016, "sceneTitle": "Javi Potter y el Rayo Vallecano", "question": "¿Qué estaba empezando a aprender Javi en 2016?", "options": ["A tocar la guitarra.", "Magia.", "A conducir."], "correct": 1, "explanation": "Javi estaba haciendo sus pinitos en magia; aparecen cartas y destellos en su truco."},
 
  {"year": 2026, "sceneTitle": "Seis angelitos, una sola felicitación", "question": "¿Qué cambió en 2026 en la forma de representar a los familiares fallecidos?", "options": ["Aparecen como angelitos sosteniendo la pancarta.", "Vuelven a ir en el trineo de LEGO.", "Viajan en un autobús."], "correct": 0, "explanation": "Esta vez sustituí el trineo de LEGO por los seis angelitos que sostienen juntos la felicitación familiar."},
- {"year": 2026, "sceneTitle": "Chulín, incorporado a última hora", "question": "¿Por qué Chulín aparece junto a los angelitos pero sin alas?", "options": ["Porque estaba en el puesto de naranjas.", "Porque lo incorporé a última hora.", "Porque se había perdido su disfraz."], "correct": 1, "explanation": "Chulín se incorporó a última hora y se quedó sin alas, pero no quería dejarlo fuera."},
- {"year": 2026, "sceneTitle": "Javier y Gloria, otro viaje en avioneta", "question": "¿Qué pequeños animales puse en la avioneta de Javier y Gloria?", "options": ["Pájaros.", "Perros.", "Dos gatos."], "correct": 2, "explanation": "Javier y Gloria son grandes amantes de los gatos y puse dos pequeños detalles en la avioneta."},
+ {"year": 2026, "sceneTitle": "Chulín, incorporado a última hora", "question": "¿Qué mascota aparece junto a los angelitos y también lleva alas?", "options": ["Tequila.", "Chulín.", "El gato de Alicia y Pato."], "correct": 1, "explanation": "Chulín se incorporó a última hora y ahora también tiene sus propias alas. No quería dejarlo fuera de la felicitación familiar."},
+ {"year": 2026, "sceneTitle": "Javier y Gloria, otro viaje en avioneta", "question": "¿Qué pequeños animales puse en la avioneta de Javier y Gloria?", "options": ["Pájaros.", "Perros.", "Gatos."], "correct": 2, "explanation": "Javier y Gloria son grandes amantes de los gatos; por eso aparecen también en las ventanillas de la avioneta."},
  {"year": 2026, "sceneTitle": "Teresa y Gabi, volando con los abuelos", "question": "¿Por qué Teresa y Gabi aparecen volando con Javier y Gloria?", "options": ["Porque suelen hacer viajes y excursiones juntos.", "Porque Teresa y Gabi querían ser pilotos.", "Porque hicieron un curso de parapente."], "correct": 0, "explanation": "Los abuelos hacen muchos viajes y suelen llevar a Teresa y Gabi."},
  {"year": 2026, "sceneTitle": "Antonio, Isabel y Kira: naranjas de Valencia", "question": "¿Por qué Antonio e Isabel tienen un puesto de naranjas?", "options": ["Porque ganaron un concurso de cocina.", "Porque viven en Valencia.", "Porque habían abierto un supermercado."], "correct": 1, "explanation": "El puesto de naranjas hace referencia a Valencia, donde viven Antonio e Isabel con la pequeña Kira."},
  {"year": 2026, "sceneTitle": "Juan Pedro, una cerveza", "question": "¿Qué lleva Juan Pedro en la mano, sentado en la mesa?", "options": ["Una taza de chocolate.", "Un móvil.", "Una jarra de cerveza."], "correct": 2, "explanation": "Juan Pedro aparece brindando con una jarra de cerveza."},
  {"year": 2026, "sceneTitle": "Ana y Sofía, ganchillo", "question": "¿Qué están haciendo Ana y Sofía en la mesa?", "options": ["Ganchillo.", "Jugando a las cartas.", "Pintando cuadros."], "correct": 0, "explanation": "A ambas les encanta hacer ganchillo, así que las puse juntas en la mesa."},
  {"year": 2026, "sceneTitle": "Nieves, cortando el pastel", "question": "¿Qué hace Nieves, como tantas veces en las reuniones familiares?", "options": ["Reparte las cartas.", "Corta el pastel.", "Arregla el carrito."], "correct": 1, "explanation": "Nieves suele encargarse de cortar el pastel."},
  {"year": 2026, "sceneTitle": "Eduardo y el teléfono", "question": "¿Qué afición de Eduardo queda reflejada en la mesa?", "options": ["Coleccionar sellos.", "Cocinar.", "Usar el teléfono móvil."], "correct": 2, "explanation": "Eduardo está pendiente del teléfono, como le gusta hacer."},
- {"year": 2026, "sceneTitle": "Elena y Jordi, preparando el siguiente viaje", "question": "¿Qué consultan Elena y Jordi?", "options": ["Un mapa para preparar un viaje.", "Un libro de recetas.", "Una partitura."], "correct": 0, "explanation": "Los dos aparecen mirando un mapa, planeando el próximo viaje."},
+ {"year": 2026, "sceneTitle": "Elena y Horty, preparando el siguiente viaje", "question": "¿Qué consultan Elena y Horty?", "options": ["Un mapa para preparar un viaje.", "Un libro de recetas.", "Una partitura."], "correct": 0, "explanation": "Las dos aparecen mirando un mapa, planeando el próximo viaje."},
  {"year": 2026, "sceneTitle": "Isabel, bailando en Belén", "question": "¿Qué afición aparece de nuevo en Isabel?", "options": ["El surf.", "El baile.", "La pintura."], "correct": 1, "explanation": "Isabel vuelve a bailar, esta vez vestida al estilo hebreo."},
  {"year": 2026, "sceneTitle": "Nacho, fiel a Estudiantes", "question": "¿Qué equipo de baloncesto lleva Nacho en su bandera?", "options": ["Real Madrid.", "Valencia Basket.", "Estudiantes."], "correct": 2, "explanation": "Nacho es socio de Estudiantes y un gran amante del baloncesto."},
  {"year": 2026, "sceneTitle": "Javi, Alejandra, Fátima y Alejandrita", "question": "¿Cómo se llaman las dos pequeñas de Javi y Alejandra?", "options": ["Fátima y Alejandrita.", "Kai y Kira.", "Gabi y Teresa."], "correct": 0, "explanation": "Los cuatro aparecen juntos delante del portal: Javi, Alejandra, Fátima y Alejandrita."},
@@ -3900,6 +3909,8 @@ const ANECDOTAS = [
  {"year": 2026, "sceneTitle": "Javi, prácticas forestales", "question": "¿Por qué Javi aparece podando un árbol?", "options": ["Porque era aficionado a la pintura.", "Porque había comprado una casa en la montaña.", "Porque estaba haciendo prácticas de estudios forestales."], "correct": 2, "explanation": "La poda recuerda las prácticas relacionadas con la formación forestal de Javi."},
  {"year": 2026, "sceneTitle": "Isaac y Blanca, escaladores", "question": "¿Qué afición explica que Isaac y Blanca trepen por la torre?", "options": ["Les gusta hacer excursiones y actividades al aire libre.", "Trabajan como albañiles.", "Estaban ensayando una obra de teatro."], "correct": 0, "explanation": "Los representé escalando la torre por su afición a las escapadas y aventuras al aire libre."},
  {"year": 2026, "sceneTitle": "Jorge, veinte años de postales", "question": "¿Sobre qué está sentado Jorge en la terraza?", "options": ["Un saco de naranjas.", "Un montón de postales.", "Un mapa de Belén."], "correct": 1, "explanation": "El montón de postales recuerda todas las felicitaciones que he ido preparando desde 2006."},
+ {"year": 2026, "sceneTitle": "El gato de Alicia y Pato", "question": "¿De quién es el gato que aparece en el tejado de la derecha?", "options": ["De Alicia y Pato.", "De Juan Pedro y Sofía.", "De Víctor y Ana."], "correct": 0, "explanation": "Es el gato de Alicia y Pato; lo he colocado en el tejado."},
+ {"year": 2026, "sceneTitle": "Tequila, corriendo por la plaza", "question": "¿Cómo se llama el perro de Juan Pedro y Sofía que corre por la plaza?", "options": ["Chulín.", "Tequila.", "Nico."], "correct": 1, "explanation": "Tequila aparece corriendo por Belén, cerca del nacimiento."},
  {"year": 2025, "sceneTitle": "Una plaza que cambia de estilo", "question": "¿Qué tiene en común el fondo de 2025 con otra postal?", "options": ["Recupera la plaza y los edificios de 2024.", "Es el mismo universo espacial de 2022.", "Es la aldea de LEGO de 2020."], "correct": 0, "explanation": "Reutilicé la plaza de la postal de cuentos de 2024, transformándola en un dibujo de líneas más sencillas."},
  {"year": 2025, "sceneTitle": "El número 122 de nuestra casa", "question": "¿Qué significa el número 122 de la fachada?", "options": ["El número de postales que llevaba dibujadas.", "El número de nuestra casa en la calle Claudio Coello.", "El número de la casa de Belén."], "correct": 1, "explanation": "El 122 recuerda nuestra casa familiar, que estaba en la calle Claudio Coello."},
  {"year": 2025, "sceneTitle": "Antonio e Isabel, CrossFit", "question": "¿Qué actividad practicaban Antonio e Isabel en Valencia?", "options": ["Surf.", "Pádel.", "CrossFit."], "correct": 2, "explanation": "Los dos practicaban CrossFit e Isabel era monitora. Por eso los situé en el gimnasio."},
@@ -3933,10 +3944,10 @@ const ANECDOTAS = [
  {"year": 2024, "sceneTitle": "Toñín y Mariela, Yogui y Bubú", "question": "¿Quiénes representan al oso Yogui y a Bubú?", "options": ["Javier y Gloria.", "Toñín y Mariela.", "Juan Pedro y Sofía."], "correct": 1, "explanation": "Toñín es Yogui y Mariela es Bubú."},
  {"year": 2024, "sceneTitle": "Guille, Andrea y Kai", "question": "¿Qué acontecimiento de 2024 explica la pequeña cesta de Guille y Andrea?", "options": ["Un viaje a la montaña.", "Una mudanza.", "El nacimiento de Kai."], "correct": 2, "explanation": "Guille y Andrea habían sido padres de Kai ese año, y su pequeña aparece en la cesta."},
  {"year": 2024, "sceneTitle": "Alejandra y Javi, Cenicienta y su príncipe", "question": "¿Por qué Alejandra y Javi son Cenicienta y el príncipe azul?", "options": ["Porque se habían casado ese año.", "Porque trabajaban en un teatro.", "Porque habían ganado un concurso de disfraces."], "correct": 0, "explanation": "El matrimonio de Alejandra y Javi inspiró su representación como Cenicienta y el príncipe."},
- {"year": 2024, "sceneTitle": "Isaac Junior y su pareja, Caperucita y el lobo", "question": "¿Qué pareja de personajes representan Isaac Junior y su pareja?", "options": ["Aladino y Jasmine.", "Caperucita Roja y el lobo.", "Robin Hood y Lady Marian."], "correct": 1, "explanation": "Su pareja aparece como Caperucita y él como el lobo."},
+ {"year": 2024, "sceneTitle": "Isaac Junior e Irene, Caperucita y el lobo", "question": "¿Qué personajes de cuento representan Isaac Junior e Irene?", "options": ["Aladino y Jasmine.", "Caperucita Roja y el lobo.", "Robin Hood y Lady Marian."], "correct": 1, "explanation": "Irene aparece como Caperucita e Isaac Junior como el lobo."},
  {"year": 2024, "sceneTitle": "Ángel y Enzo, Baloo y Mowgli", "question": "¿Qué cuento comparten Ángel y Enzo como Baloo y Mowgli?", "options": ["Pinocho.", "Blancanieves.", "El libro de la selva."], "correct": 2, "explanation": "Ángel es el oso Baloo y Enzo representa a Mowgli."},
  {"year": 2024, "sceneTitle": "Sofía y Juan Pedro, Robin Hood y Little John", "question": "¿Qué personaje representa Sofía?", "options": ["Robin Hood.", "Campanilla.", "Mulán."], "correct": 0, "explanation": "Sofía aparece como Robin Hood y Juan Pedro como Little John."},
- {"year": 2024, "sceneTitle": "Vanessa y su pareja, en el País de las Maravillas", "question": "¿En qué mundo de fantasía aparecen Vanessa y su pareja?", "options": ["El país de Nunca Jamás.", "El País de las Maravillas.", "El bosque de Blancanieves."], "correct": 1, "explanation": "Vanessa es Alicia en el País de las Maravillas y su pareja recuerda la merienda del té."},
+ {"year": 2024, "sceneTitle": "Andressa y Álvaro, en el País de las Maravillas", "question": "¿En qué mundo de fantasía aparecen Andressa y Álvaro?", "options": ["El país de Nunca Jamás.", "El País de las Maravillas.", "El bosque de Blancanieves."], "correct": 1, "explanation": "Andressa es Alicia en el País de las Maravillas y Álvaro recuerda la merienda del té."},
  {"year": 2024, "sceneTitle": "Víctor, el cerdito de los ladrillos", "question": "¿Cuál de los tres cerditos representa Víctor?", "options": ["El de la paja.", "El de la madera.", "El de los ladrillos."], "correct": 2, "explanation": "Víctor es el cerdito constructor, el albañil que utiliza ladrillos."},
  {"year": 2024, "sceneTitle": "Jorge, el cerdito de la paja", "question": "¿Qué material lleva Jorge, como uno de los tres cerditos?", "options": ["Paja.", "Madera.", "Ladrillos."], "correct": 0, "explanation": "Jorge lleva la paja, mientras que Nacho representa al cerdito de la madera y Víctor al de los ladrillos."},
  {"year": 2024, "sceneTitle": "La Estrella de Velázquez", "question": "¿Qué historia familiar recuerda el cartel de La Estrella de Velázquez?", "options": ["Una excursión a Velázquez.", "La tienda que tenía papá.", "Una película favorita."], "correct": 1, "explanation": "La Estrella de Velázquez era la tienda de papá; su estrella vuelve a aparecer, como en 2006."},
@@ -3954,7 +3965,7 @@ const ANECDOTAS = [
  {"year": 2023, "sceneTitle": "Elena, siempre viajera", "question": "¿Por qué Elena aparece con un mapa?", "options": ["Porque estudiaba cartografía.", "Porque organizaba una carrera.", "Porque siempre ha sido muy viajera."], "correct": 2, "explanation": "El mapa alude a su gusto por viajar."},
  {"year": 2023, "sceneTitle": "Sofía, manos de costurera", "question": "¿Qué habilidad de Sofía aparece en el dibujo?", "options": ["La costura.", "La jardinería.", "La carpintería."], "correct": 0, "explanation": "Sofía es muy hábil con la costura; aparece con máquina, tijeras y telas."},
  {"year": 2023, "sceneTitle": "Tequila, el perro de la familia", "question": "¿Cómo se llama el perro de Juan Pedro y Sofía?", "options": ["Chulín.", "Tequila.", "Trufa."], "correct": 1, "explanation": "Tequila está encima de las telas de Sofía."},
- {"year": 2023, "sceneTitle": "Vanessa y su novio, dos abogados", "question": "¿Qué profesión comparten Vanessa y su pareja?", "options": ["Medicina.", "Enseñanza.", "Derecho."], "correct": 2, "explanation": "Los dos son abogados, por eso aparecen con sus togas y documentos."},
+ {"year": 2023, "sceneTitle": "Andressa y Álvaro, dos abogados", "question": "¿Qué profesión comparten Andressa y Álvaro?", "options": ["Medicina.", "Enseñanza.", "Derecho."], "correct": 2, "explanation": "Los dos son abogados, por eso aparecen con sus togas y documentos."},
  {"year": 2023, "sceneTitle": "Paula y su ordenador", "question": "¿Qué palabra aparece en la pantalla del ordenador de Paula?", "options": ["Ingeniera.", "Profesora.", "Abogada."], "correct": 0, "explanation": "La pantalla pone «Ingeniera», aunque Jorge no recuerda exactamente qué estudiaba Paula."},
  {"year": 2023, "sceneTitle": "María, viva la Virgen del Rocío", "question": "¿Por qué María escribió «Viva la Virgen del Rocío» en la pizarra?", "options": ["Porque vivía en Italia.", "Porque es de Sevilla.", "Porque enseñaba música."], "correct": 1, "explanation": "Aunque trabajaba en Madrid, María es de Sevilla."},
  {"year": 2023, "sceneTitle": "Alejandra y Javi: ¡boda!", "question": "¿Qué celebran Alejandra y Javi con el cartel «Boda»?", "options": ["Un aniversario de sus padres.", "Un viaje de amigos.", "Que estaban comprometidos."], "correct": 2, "explanation": "El cartel recuerda el compromiso de Alejandra y Javi."},
@@ -3965,7 +3976,7 @@ const ANECDOTAS = [
  {"year": 2023, "sceneTitle": "Isabel, repitiendo vestido de bailaora", "question": "¿Qué tiene de especial el traje de Isabel?", "options": ["Se lo habían regalado ese día.", "Jorge lo había usado en otra postal.", "Era un traje de astronauta."], "correct": 1, "explanation": "Jorge recuperó el traje de bailaora de otra postal, porque bailar es una de sus aficiones."},
  {"year": 2023, "sceneTitle": "Eduardo y Abbey Road", "question": "¿Qué afición explica que Eduardo lleve Abbey Road?", "options": ["El senderismo.", "La cocina italiana.", "Su pasión por los Beatles."], "correct": 2, "explanation": "Eduardo es un gran aficionado a los Beatles; de ahí la referencia a Abbey Road."},
  {"year": 2023, "sceneTitle": "Nieves, de compras en Mercadona", "question": "¿Qué solía hacer Nieves en Mercadona?", "options": ["La compra de casa.", "Trabajar de cajera.", "Organizar juegos."], "correct": 0, "explanation": "Nieves se encargaba habitualmente de hacer la compra."},
- {"year": 2023, "sceneTitle": "Isaac Junior y su pareja, informáticos", "question": "¿Qué tienen en común Isaac Junior y su pareja?", "options": ["Los estudios forestales.", "La informática.", "El trabajo en un restaurante."], "correct": 1, "explanation": "Los dos se dedicaban a la informática; por eso aparecen con sus camisetas, robot y ordenador."},
+ {"year": 2023, "sceneTitle": "Isaac Junior e Irene, informáticos", "question": "¿Qué tienen en común Isaac Junior e Irene?", "options": ["Los estudios forestales.", "La informática.", "El trabajo en un restaurante."], "correct": 1, "explanation": "Los dos se dedicaban a la informática; por eso aparecen con sus camisetas, robot y ordenador."},
  {"year": 2023, "sceneTitle": "Isaac y Blanca, jugadores de pádel", "question": "¿Qué deporte practicaban Isaac y Blanca?", "options": ["Baloncesto.", "Natación.", "Pádel."], "correct": 2, "explanation": "La pista y las palas recuerdan que jugaban al pádel."},
  {"year": 2022, "sceneTitle": "Rodrigo, baloncesto espacial", "question": "¿Qué afición de Rodrigo aparece en el espacio?", "options": ["El baloncesto.", "El fútbol.", "La natación."], "correct": 0, "explanation": "Rodrigo lleva un balón de baloncesto, su afición reflejada en el dibujo."},
  {"year": 2022, "sceneTitle": "Jacobo, el artista del grafiti", "question": "¿Por qué Jacobo pinta un grafiti en un planeta?", "options": ["Estaba decorando su habitación.", "Le gustaba mucho pintar desde pequeño.", "Había ganado un concurso de arte espacial."], "correct": 1, "explanation": "A Jacobo ya le gustaba mucho pintar de pequeño y por eso lleva un bote de pintura."},
@@ -3984,7 +3995,6 @@ const ANECDOTAS = [
  {"year": 2021, "sceneTitle": "Una gran felicitación", "question": "¿Qué quiso hacer Jorge de manera diferente en la Navidad de 2021?", "options": ["Reunir a todos en un gran retrato familiar.", "Dibujar una casa con pequeñas escenas.", "Ambientar la postal en el espacio."], "correct": 0, "explanation": "Esta vez Jorge decidió juntar a todos bajo una misma pancarta de Feliz Navidad, en lugar de representar anécdotas individuales."},
  {"year": 2021, "sceneTitle": "El trineo de los que nos acompañan", "question": "¿Quiénes viajan en el trineo que aparece en el cielo?", "options": ["Los cuatro miembros más pequeños de la familia.", "Papá, Isabel, el tío Bernardo y la tía Emilia.", "Cuatro personajes disfrazados de Reyes Magos."], "correct": 1, "explanation": "Son los cuatro familiares que ya nos habían dejado y que seguían estando presentes en el recuerdo familiar."},
  {"year": 2021, "sceneTitle": "Una familia que acoge", "question": "¿Por qué aparece Marta en el retrato familiar?", "options": ["Porque había diseñado la pancarta.", "Porque organizaba los viajes navideños.", "Porque cuidaba de mamá y la familia la acogió como una más."], "correct": 2, "explanation": "Marta cuidaba de mamá en aquella época y formaba parte de la vida cotidiana de la familia."},
- {"year": 2021, "sceneTitle": "Un detalle curioso: los Reyes Magos", "question": "¿Qué personajes habituales de las postales no aparecen en la de 2021?", "options": ["Los Reyes Magos.", "Los renos.", "Los familiares del trineo."], "correct": 0, "explanation": "En esta ocasión no aparecen los Reyes Magos, aunque Jorge suele incluirlos en sus postales."},
  {"year": 2021, "sceneTitle": "La silueta de Belén", "question": "¿Qué símbolo navideño quiso conservar Jorge en este retrato?", "options": ["Un muñeco de nieve.", "El portal de Belén con su estrella.", "Un árbol lleno de regalos."], "correct": 1, "explanation": "El pequeño portal y su estrella pueden verse en la esquina inferior izquierda."},
  {"year": 2006, "sceneTitle": "Toño, el informático de la familia", "question": "¿Por qué toda la familia recurría a Toño?", "options": ["Por sus conocimientos de informática.", "Porque organizaba las fiestas.", "Porque era pintor."], "correct": 0, "explanation": "Toño era el informático de la familia: cada problema con un ordenador acababa llegando a él."},
  {"year": 2006, "sceneTitle": "Los tíos Bernardo y Emilia: por todo lo alto", "question": "¿Qué costumbre del tío Bernardo inspiró la broma del ático?", "options": ["Su afición a las alturas.", "Celebrar sus cumpleaños por todo lo alto.", "Su gusto por las mudanzas."], "correct": 1, "explanation": "Le encantaba celebrar sus cumpleaños por todo lo alto. La tía Emilia le propone subir al ático."},
@@ -4002,7 +4012,7 @@ const ANECDOTAS = [
  {"year": 2006, "sceneTitle": "Yoli y Nacho, la avioneta", "question": "¿Por qué Yoli temía que la echaran al subirse a la avioneta?", "options": ["No quería viajar en Navidad.", "Trabajaba en tierra para Iberia.", "Había perdido un concurso de vuelo."], "correct": 1, "explanation": "Yoli trabajaba en tierra para Iberia; Jorge la puso en una avioneta junto con Nacho."},
  {"year": 2015, "sceneTitle": "Gloria, Javier, Alicia y Pato: ¡Podremos!", "question": "¿A qué hacía alusión el «¡Podremos!» de Gloria, Javier, Alicia y Pato?", "options": ["A las elecciones y la aparición de Podemos en la política española.", "A una apuesta sobre el tiempo de Navidad.", "A un reto deportivo de la familia."], "correct": 0, "explanation": "El guiño surgió de las elecciones y de la presencia de Podemos en el panorama político de aquel año."},
  {"year": 2015, "sceneTitle": "Pato, ¡aúpa Atleti!", "question": "¿Por qué Pato lleva una tabla de surf rojiblanca?", "options": ["Porque estaba aprendiendo a surfear.", "Porque es del Atlético de Madrid.", "Porque se había comprado una tabla para las vacaciones."], "correct": 1, "explanation": "Pato es aficionado del Atlético de Madrid. Por eso la tabla luce sus colores y el bocadillo dice «¡Y aúpa Atleti!»."},
- {"year": 2015, "sceneTitle": "Jackie, Toño, Vanessa y Enzo: rumbo a Brasil", "question": "¿Por qué el coche volador pone rumbo a Brasil?", "options": ["Porque iban a competir en una carrera de coches.", "Porque era el destino de un concurso.", "Porque Jackie es de Brasil y habían viajado allí."], "correct": 2, "explanation": "Jackie es de Brasil. Jorge recuerda que los cuatro viajaron allí, posiblemente para pasar las Navidades."},
+ {"year": 2015, "sceneTitle": "Jackie, Toño, Andressa y Enzo: rumbo a Brasil", "question": "¿Por qué el coche volador pone rumbo a Brasil?", "options": ["Porque iban a competir en una carrera de coches.", "Porque era el destino de un concurso.", "Porque Jackie es de Brasil y habían viajado allí."], "correct": 2, "explanation": "Jackie es de Brasil. Jorge recuerda que los cuatro viajaron allí, posiblemente para pasar las Navidades."},
  {"year": 2015, "sceneTitle": "Paula y Lucía en parapente", "question": "¿Qué explica la travesura de Paula y Lucía en parapente?", "options": ["Siempre estaban juntas y organizaban juntas sus travesuras.", "Habían participado en una competición de vuelo.", "Una de ellas trabajaba de piloto."], "correct": 0, "explanation": "Paula y Lucía iban siempre juntas y juntas montaban sus pequeñas aventuras. De ahí la pregunta de si su madre les dejaría hacerlo."},
  {"year": 2015, "sceneTitle": "La cigüeña anuncia a Jacobo", "question": "¿Qué nuevo miembro de la familia anunciaba la cigüeña?", "options": ["Enzo.", "Jacobo.", "Rodri."], "correct": 1, "explanation": "Yoli estaba embarazada y la familia esperaba la llegada de Jacobo."},
  {"year": 2015, "sceneTitle": "Mamá y la sopita de almendras", "question": "¿Qué plato navideño propone mamá junto al portal?", "options": ["Turrón de chocolate.", "Un roscón de Reyes.", "Sopita de almendras."], "correct": 2, "explanation": "Mamá era muy buena cocinando y estaba muy cerca del nacimiento. En lugar de incienso y mirra, propone la sopita de almendras."},
