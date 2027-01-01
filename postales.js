@@ -1105,36 +1105,11 @@ const POSTALES = [
 },
  {
   "year": 2014,
-  "image": "assets/2014.webp",
-  "title": "No rebajemos la Navidad",
-  "description": "Una felicitación sin personajes familiares, centrada en el nacimiento y en el sentido de celebrar la Navidad.",
-  "intro": "En 2014 no hice una postal con los personajes de la familia, como venía haciendo en otros años. En su lugar os envié una felicitación mucho más sencilla, con las figuras de José, María y el Niño y una etiqueta de rebajas. Quería recordaros algo importante para mí: «Querida familia: si en la primera Navidad no hubo rebajas, ¿por qué nos empeñamos en lo contrario? No rebajemos la Navidad, celebrémosla».\n\nNo recuerdo bien por qué aquel año no preparé la habitual postal de la familia. Es posible que fuera el año en que intenté llegar por sorpresa a Madrid para pasar el fin de año con vosotros, y que pensara que íbamos a celebrarlo juntos. Pero no estoy seguro. En cualquier caso, el deseo de compartir la Navidad con todos vosotros seguía siendo el mismo.",
-  "scenes": [
-    {
-      "title": "La Sagrada Familia",
-      "text": "En lugar de los habituales personajes de la familia, elegí las figuras de José, María y Jesús. El nacimiento de Jesús es el centro de esta felicitación.",
-      "x": 21.2,
-      "y": 49.0
-    },
-    {
-      "title": "La etiqueta de rebajas",
-      "text": "La etiqueta comercial colocada junto al nacimiento contrasta con la sencillez de la primera Navidad. Es un juego de palabras que invita a no desvirtuar su sentido.",
-      "x": 34.7,
-      "y": 73.0
-    },
-    {
-      "title": "La reflexión",
-      "text": "El mensaje que os envié fue: «Si en la primera Navidad no hubo rebajas, ¿por qué nos empeñamos en lo contrario? No rebajemos la Navidad, celebrémosla».",
-      "x": 70.7,
-      "y": 72.7
-    },
-    {
-      "title": "Las campanas",
-      "text": "Las campanas doradas con un lazo son uno de los pocos adornos de esta felicitación, mucho más sencilla que las otras.",
-      "x": 92.8,
-      "y": 11.0
-    }
-  ]
+  "image": "assets/2014.webp?v=20270101-1",
+  "title": "La Navidad de 2014",
+  "description": "La postal familiar recuperada, repleta de escenas, personajes y guiños navideños. Su historia está pendiente de completar.",
+  "intro": "",
+  "scenes": []
 },
  {
   "year": 2016,
@@ -3503,8 +3478,6 @@ const RETOS = [
  {"year": 2013, "prompt": "Encuentra a Víctor en lo alto del edificio.", "hint": "Mira cerca del cartel azul con las piezas de construcción, arriba a la derecha.", "x": 77.6, "y": 23.8, "rx": 5.2, "ry": 6.1},
  {"year": 2013, "prompt": "Encuentra a Jorge vestido de Papá Noel.", "hint": "Busca en la esquina inferior derecha, junto a su firma.", "x": 90.5, "y": 85.9, "rx": 5.9, "ry": 8.0},
 
- {"year": 2014, "prompt": "Encuentra las campanas doradas.", "hint": "Mira en la esquina superior derecha.", "x": 92.8, "y": 11.0, "rx": 6, "ry": 9},
- {"year": 2014, "prompt": "Encuentra las tres figuras del nacimiento.", "hint": "Búscalas en el lado izquierdo de la felicitación.", "x": 21.2, "y": 49.0, "rx": 13.0, "ry": 29},
 
  {"year": 2012, "prompt": "Encuentra el coche que arrastra el trineo de papá.", "hint": "Busca arriba a la izquierda, con las mascotas.", "x": 29.7, "y": 8.5, "rx": 9.5, "ry": 7.5},
  {"year": 2012, "prompt": "Encuentra el símbolo de que no hay cobertura.", "hint": "Mira en el globo que lleva a Nieves y Eduardo.", "x": 59.5, "y": 16.9, "rx": 3.8, "ry": 4.6},
@@ -3692,7 +3665,6 @@ const RETOS = [
  {"year": 2012, "prompt": "Encuentra la moto naranja.", "hint": "Mira debajo de la gran pancarta, a la derecha del centro.", "x": 58.6, "y": 59.7, "rx": 5, "ry": 5.3},
  {"year": 2013, "prompt": "Encuentra el nacimiento de piezas.", "hint": "Busca el tejado blanco con una estrella amarilla.", "x": 67.7, "y": 57.4, "rx": 7, "ry": 9},
  {"year": 2013, "prompt": "Encuentra la bicicleta que vuela frente a la luna.", "hint": "Mira arriba a la izquierda.", "x": 20.3, "y": 13.2, "rx": 4.2, "ry": 5},
- {"year": 2014, "prompt": "Encuentra la etiqueta de «Rebajas».", "hint": "Mira junto a las figuras del nacimiento.", "x": 34.7, "y": 73, "rx": 7.6, "ry": 16},
  {"year": 2016, "prompt": "Encuentra el grupo que toca música.", "hint": "Busca hacia la parte inferior, a la derecha del centro.", "x": 54.7, "y": 66, "rx": 8.5, "ry": 8},
  {"year": 2016, "prompt": "Encuentra el muñeco de nieve.", "hint": "Mira en la esquina inferior izquierda.", "x": 8.1, "y": 89, "rx": 6, "ry": 9},
  {"year": 2017, "prompt": "Encuentra el cartel «Familiarízate».", "hint": "Busca el mayor cartel amarillo en la mitad inferior.", "x": 70.5, "y": 80.8, "rx": 13.7, "ry": 10},
@@ -3752,9 +3724,6 @@ const ANECDOTAS = [
  {"year": 2013, "sceneTitle": "Víctor, otro edificio entregado", "question": "¿Por qué aparece Víctor entregando un edificio?", "options": ["Porque era conductor.", "Porque era informático.", "Porque era aparejador."], "correct": 2, "explanation": "Su trabajo consistía en supervisar y entregar las obras."},
  {"year": 2013, "sceneTitle": "Marta y Juan Pedro", "question": "¿Qué costumbre de Juan Pedro aparece al final de la calle?", "options": ["Invitar a los demás.", "Coleccionar vinilos.", "Estudiar idiomas."], "correct": 0, "explanation": "Juan Pedro solía invitar a la familia a tomar algo."},
 
- {"year": 2014, "sceneTitle": "La reflexión", "question": "¿Cuál era la invitación central de la felicitación de 2014?", "options": ["No rebajemos la Navidad, celebrémosla.", "Preparemos más regalos.", "Celebremos una fiesta de disfraces."], "correct": 0, "explanation": "Jorge quería invitar a la familia a celebrar la Navidad sin rebajar su verdadero sentido."},
- {"year": 2014, "sceneTitle": "La etiqueta de rebajas", "question": "¿Qué objeto utiliza Jorge para hacer el juego de palabras?", "options": ["Una caja de regalo.", "Una etiqueta comercial de rebajas.", "Unos globos."], "correct": 1, "explanation": "La etiqueta de rebajas junto a la Sagrada Familia contrasta con el sentido de la primera Navidad."},
- {"year": 2014, "sceneTitle": "La Sagrada Familia", "question": "¿Qué diferencia a la postal de 2014 de la mayoría de los otros años?", "options": ["Todos aparecen vestidos de astronautas.", "Es un collage de fotografías.", "No aparecen las caricaturas familiares; el mensaje se centra en el nacimiento."], "correct": 2, "explanation": "Ese año Jorge envió una sencilla felicitación con la Sagrada Familia y un mensaje, sin la habitual composición de personajes familiares."},
 
  {"year": 2012, "sceneTitle": "Feliz Navidad a todos", "question": "¿Qué ambiente social inspiró la presencia de tantas pancartas en la postal?", "options": ["Las manifestaciones y protestas por los recortes.", "Un desfile de carnaval.", "Una carrera ciclista."], "correct": 0, "explanation": "Jorge quiso recoger con humor aquel ambiente de manifestaciones."},
  {"year": 2012, "sceneTitle": "Papá e Isabel, en el coche volador", "question": "¿Qué vehículo arrastra el trineo de papá esta Navidad?", "options": ["Un avión.", "Un coche.", "Un barco."], "correct": 1, "explanation": "Isabel conduce un coche volador que lleva el trineo de papá."},
